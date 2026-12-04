@@ -9,10 +9,38 @@ IG is published to:
 Check out [index](input/pagecontent/index.md) on how to start working with this IG.
 
 ## Building locally
-- For Linux/unix systems use shell script `docker-build.sh` to build the IG. Only OCI container management tool is required to run the build script, i.e docker.
-- For Windows systems use `docker-build.bat` to build the IG. You docker desktop installed on your PC: https://www.docker.com/products/docker-desktop/.
+The repository intentionally contains no build scripts (`_genonce.sh`, `_updatePublisher.sh`, ...): the IG Publisher reports
+scripts committed to an IG's repository as an error, and future versions will refuse to build such IGs. Scripts in the root
+folder are git-ignored, so if you prefer them, get them from [HL7/ig-publisher-scripts](https://github.com/HL7/ig-publisher-scripts)
+and keep them local.
+
+Only an OCI container tool (e.g. docker, [Docker Desktop](https://www.docker.com/products/docker-desktop/) on Windows/macOS) is required.
+Run the commands below from the repository root.
+
+1. Download the latest IG Publisher (repeat to update it):
+
+   Linux/macOS:
+   ```bash
+   curl -L https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -o input-cache/publisher.jar --create-dirs
+   ```
+   Windows (PowerShell):
+   ```powershell
+   New-Item -ItemType Directory -Force input-cache | Out-Null; Invoke-WebRequest https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -OutFile input-cache/publisher.jar
+   ```
+
+2. Build the IG (SUSHI runs automatically as part of the build):
+
+   Linux/macOS:
+   ```bash
+   docker run --rm -it -v "$PWD":/workdir -v ~/.fhir:/home/publisher/.fhir -e JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8 hl7fhir/ig-publisher-base:latest bash -c "cd /workdir && java -jar input-cache/publisher.jar -ig . -tx https://term.tehik.ee/fhir/"
+   ```
+   Windows (PowerShell):
+   ```powershell
+   docker run --rm -it -v "${PWD}:/workdir" -v "$env:USERPROFILE\.fhir:/home/publisher/.fhir" -e JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8 hl7fhir/ig-publisher-base:latest bash -c "cd /workdir && java -jar input-cache/publisher.jar -ig . -tx https://term.tehik.ee/fhir/"
+   ```
 
 When build is successful, a static site is generated in the output folder. Open `output/index.html` in your browser to see it.
+Check `output/qa.html` for errors and warnings.
 
 ## Publishing
 IG is automatically built and published on every commit to the repository. There are two ways to publish the IG:
