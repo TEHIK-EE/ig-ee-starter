@@ -1,0 +1,39 @@
+# ig-ee-starter#0.1.0: TEHIK FHIR IG Starter(en)
+
+## Pages
+
+* [Home](index.md)
+* [Downloads](downloads.md)
+* [Contacts](contacts.md)
+* [Diagram examples](page1.md)
+* [Artifacts Summary](artifacts.md)
+* [Sample page 2](page2.md)
+* [Search](search.md)
+
+## Resources
+
+### CodeSystems
+
+* [Observation Code System](CodeSystem-ee-observation-code-system.md)
+
+### ValueSets
+
+* [Body Position ValueSet](ValueSet-ee-body-position-vs.md)
+* [Observation Code ValueSet](ValueSet-ee-observation-code-vs.md)
+
+### Resource Profiles
+
+* [Clinical Observation](StructureDefinition-ee-clinical-observation.md)
+
+### Extensions
+
+* [Body Position During Measurement](StructureDefinition-ee-body-position-extension.md)
+
+### ImplementationGuides
+
+* [TEHIK FHIR IG Starter](ImplementationGuide-ig-ee-starter.md)
+
+### Examples
+
+* [EEClinicalObservationExample (Observation)](Observation-EEClinicalObservationExample.md)
+* [example (Patient)](Patient-example.md)

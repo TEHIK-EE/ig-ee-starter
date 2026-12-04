@@ -1,0 +1,24 @@
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-ig-ee-starter.json	5388	-	0	0	0	0	0	0	8	53	0	0	0	0	0	0	0	1	0	0	0	48	68	0	0	0	2	0	1
+fsh-generated/resources/CodeSystem-ee-observation-code-system.json	542	7	0	0	2	0	0	0	1	8	0	0	1	0	0	0	0	0	0	0	0	9	101	0	0	0	0	0	0
+fsh-generated/resources/Observation-EEClinicalObservationExample.json	1171	3	0	0	0	0	0	0	0	395	0	0	0	0	0	0	0	0	0	0	0	10	27	0	0	0	0	0	0
+fsh-generated/resources/Patient-example.json	192	4	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	7	17	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-ee-body-position-extension.json	1472	5	0	15	0	0	0	0	0	56	0	0	0	0	0	0	0	0	0	0	0	20	818	0	0	0	2	0	0
+fsh-generated/resources/StructureDefinition-ee-clinical-observation.json	2047	9	0	78	0	0	0	0	0	48	0	0	1	0	0	0	0	1	0	0	0	80	1183	0	0	0	11	0	1
+fsh-generated/resources/ValueSet-ee-body-position-vs.json	724	3	0	0	0	0	0	0	1	251	0	0	0	0	0	0	0	0	0	0	0	7	267	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-ee-observation-code-vs.json	486	1	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	5	70	0	0	0	0	0	0
+/fsh-generated/includes/fsh-link-references.md	446	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/fsh-generated/includes/menu.xml	1744	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/search.xml	446	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	37	0	0	0	0	0	0
+/input/pagecontent/page2.md	209	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/page1.md	487	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/contacts.md	373	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/index.md	2089	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/downloads.xml	1169	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	26	0	0	0	0	0	0
+/template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/template/config/_config.yml	140	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images/robots.txt	24	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/images/sample.png	2028720	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0
