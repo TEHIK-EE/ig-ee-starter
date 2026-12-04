@@ -16,4 +16,4 @@ graph TD
 Sample diagram using [PlantUML](https://plantuml.com/) syntax.
 
 Generated from `input/images-source/sample.plantuml` file:
-{% include sample.svg %}
+{% include inline-svg.html file="sample.svg" %}

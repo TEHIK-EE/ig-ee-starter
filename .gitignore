@@ -22,3 +22,14 @@ out-fsh
 /output
 /temp
 /template
+
+# Build scripts and programs must not be committed: the IG Publisher reports them as a QA error
+# (and future versions will refuse to build). Get them from https://github.com/HL7/ig-publisher-scripts if needed.
+/*.sh
+/*.bash
+/*.zsh
+/*.bat
+/*.cmd
+/*.ps1
+/*.command
+*.jar
