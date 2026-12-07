@@ -1,8 +1,9 @@
 [//]: # (REPLACE_ME: Should replace with domain specific introduction)
 ### Intro
-This implementation guide is a base template and starter point for creating new IG within TEHIK.
+This implementation guide is the starting point for a new IG within TEHIK.
 
 It provides some conventions on how to structure IG, build it and publish generated website.
+The look of the website comes from the [TEHIK IG template](https://github.com/TEHIK-EE/ig-template).
 
 #### Source code
 [//]: # (REPLACE_ME: Use project specific GitHub repository URL)

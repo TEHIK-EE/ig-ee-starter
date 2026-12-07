@@ -1,6 +1,9 @@
 # TEHIK FHIR Implementation Guide starter
   
-Starter (template) project for creating new FHIR Implementation Guides (IG) in TEHIK-EE group.
+Starter project for creating new FHIR Implementation Guides (IG) in TEHIK-EE group.
+
+The look of the IG (logo, colours, header) comes from [ig-template](https://github.com/TEHIK-EE/ig-template),
+set by `template` in [ig.ini](ig.ini). To change the look, change the template, not the IG.
 
 IG is published to: 
 - https://github.tehik.ee/ig-ee-starter/
@@ -32,11 +35,13 @@ Run the commands below from the repository root.
 
    Linux/macOS:
    ```bash
-   docker run --rm -it -v "$PWD":/workdir -v ~/.fhir:/home/publisher/.fhir -e JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8 hl7fhir/ig-publisher-base:latest bash -c "cd /workdir && java -jar input-cache/publisher.jar -ig . -tx https://term.tehik.ee/fhir/"
+   mkdir -p ~/.fhir/packages
+   docker run --rm -it -w /workdir -v "$PWD":/workdir -v ~/.fhir:/home/publisher/.fhir hl7fhir/ig-publisher-base:latest java -jar input-cache/publisher.jar -ig . -tx https://term.tehik.ee/fhir/
    ```
    Windows (PowerShell):
    ```powershell
-   docker run --rm -it -v "${PWD}:/workdir" -v "$env:USERPROFILE\.fhir:/home/publisher/.fhir" -e JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8 hl7fhir/ig-publisher-base:latest bash -c "cd /workdir && java -jar input-cache/publisher.jar -ig . -tx https://term.tehik.ee/fhir/"
+   New-Item -ItemType Directory -Force "$env:USERPROFILE\.fhir\packages" | Out-Null
+   docker run --rm -it -w /workdir -v "${PWD}:/workdir" -v "$env:USERPROFILE\.fhir:/home/publisher/.fhir" hl7fhir/ig-publisher-base:latest java -jar input-cache/publisher.jar -ig . -tx https://term.tehik.ee/fhir/
    ```
 
 When build is successful, a static site is generated in the output folder. Open `output/index.html` in your browser to see it.
