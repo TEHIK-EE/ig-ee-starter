@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Diagram examples - TEHIK FHIR IG Starter v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/tehik.css" rel="stylesheet"/>
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2"}
+    h3,h4,h5,h6{--heading-prefix:"2"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+<!-- Left logo - typically the publisher's logo - project or affiliate -->
+<div id="project-nav">
+  <a id="project-logo" no-external="true" href="https://www.tehik.ee">
+    <img height="70" src="assets/images/tehik-logo.png"/>
+  </a>
+</div>
+
+<!-- Right logo - for example the FHIR logo --><!-- Make sure you have authorization to use the FHIR logo --><!--
+  <div id="family-nav">
+    <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="70" alt="FHIR website" src="assets/images/fire.png"/> </a>
+  </div>
+-->
+<!-- search icon - if you want -->
+<div id="hl7-search">
+  <a id="hl7-search-lnk" no-external="true" href="search.html"><img alt="Search FHIR"
+      src="assets/images/search.png"/></a>
+</div>
+
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">TEHIK FHIR IG Starter</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - draft
+
+
+
+  Estonia
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R5/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guidance
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="page1.html">Page1</a>
+      </li>
+      <li>
+        <a href="page2.html">Page2</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">About
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="downloads.html">Downloads</a>
+      </li>
+      <li>
+        <a href="contacts.html">Contacts</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="toc.html">Table of Contents</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Diagram examples</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">TEHIK FHIR IG Starter - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir.ee/tools/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Diagram examples</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="paragraph-1">Paragraph #1</h3>
+
+<h4 id="mermaid-diagram">Mermaid diagram</h4>
+<p>Sample diagram using <a href="https://mermaid.js.org/">mermaid</a> syntax:</p>
+
+<pre><code class="language-mermaid">graph TD
+    ROOT --&gt;|text| ABC
+    ABC --&gt;|text| DDD
+    ABC --&gt;|exmplanations| BBB
+</code></pre>
+
+<h4 id="plantuml-diagram">PlantUML diagram</h4>
+<p>Sample diagram using <a href="https://plantuml.com/">PlantUML</a> syntax.</p>
+
+<p>Generated from <code class="language-plaintext highlighter-rouge">input/images-source/sample.plantuml</code> file:</p>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="STATE" height="635.736px" preserveAspectRatio="none" style="width:600px;height:635px;background:#FFFFFF;" version="1.1" viewBox="0 0 600 635" width="600.2324px" zoomAndPan="magnify"><defs xmlns="" /><g xmlns=""><!--cluster State3--><g class="cluster" data-qualified-name="State3" data-source-line="12" id="ent0003"><path d="M220.2331,235.2112 L524.2326,235.2112 A13.8686,13.8686 0 0 1 538.1011,249.0798 L538.1011,258.8398 L206.3646,258.8398 L206.3646,249.0798 A13.8686,13.8686 0 0 1 220.2331,235.2112" fill="#F1F1F1" /><rect fill="none" height="317.3133" rx="13.8686" ry="13.8686" style="stroke:#181818;stroke-width:0.5547;" width="331.7366" x="206.3646" y="235.2112" /><line style="stroke:#181818;stroke-width:0.5547;" x1="206.3646" x2="538.1011" y1="258.8398" y2="258.8398" /><text fill="#000000" font-family="sans-serif" font-size="15.5328" lengthAdjust="spacing" textLength="50.9974" x="346.7342" y="249.6291">State3</text></g><ellipse cx="178.6274" cy="616.8747" fill="none" rx="12.2044" ry="12.2044" style="stroke:#222222;stroke-width:1.1095;" /><ellipse cx="178.6274" cy="616.8747" fill="#222222" rx="6.6569" ry="6.6569" style="stroke:#222222;stroke-width:1.1095;" /><ellipse cx="17.7518" cy="38.832" fill="#222222" rx="11.0949" ry="11.0949" style="stroke:#222222;stroke-width:1.1095;" /><g><rect fill="#F1F1F1" height="55.4743" rx="13.8686" ry="13.8686" style="stroke:#181818;stroke-width:0.5547;" width="73.1871" x="48.8174" y="13.3138" /><line style="stroke:#181818;stroke-width:0.5547;" x1="48.8174" x2="122.0046" y1="42.4899" y2="42.4899" /><text fill="#000000" font-family="sans-serif" font-size="15.5328" lengthAdjust="spacing" textLength="50.9974" x="59.9123" y="33.2792">State1</text></g><g><rect fill="#F1F1F1" height="55.4743" rx="13.8686" ry="13.8686" style="stroke:#181818;stroke-width:0.5547;" width="73.1871" x="97.6348" y="129.81" /><line style="stroke:#181818;stroke-width:0.5547;" x1="97.6348" x2="170.822" y1="158.986" y2="158.986" /><text fill="#000000" font-family="sans-serif" font-size="15.5328" lengthAdjust="spacing" textLength="50.9974" x="108.7297" y="149.7753">State2</text></g><g><rect fill="#F1F1F1" height="73.8502" rx="13.8686" ry="13.8686" style="stroke:#181818;stroke-width:0.5547;" width="219.8691" x="215.2405" y="352.8168" /><line style="stroke:#181818;stroke-width:0.5547;" x1="215.2405" x2="435.1096" y1="400.074" y2="400.074" /><text fill="#000000" font-family="sans-serif" font-size="15.5328" lengthAdjust="spacing" textLength="197.6794" x="226.3353" y="372.7822">Accumulate Enough Data</text><text fill="#000000" font-family="sans-serif" font-size="15.5328" lengthAdjust="spacing" textLength="134.6759" x="226.3353" y="390.8633">Long State Name</text><text fill="#000000" font-family="sans-serif" font-size="13.3138" lengthAdjust="spacing" textLength="66.7122" x="220.7879" y="417.9797">Just a test</text></g><ellipse cx="325.0797" cy="276.2622" fill="#222222" rx="11.0949" ry="11.0949" style="stroke:#222222;stroke-width:1.1095;" /><g><rect fill="#F1F1F1" height="55.4743" rx="13.8686" ry="13.8686" style="stroke:#181818;stroke-width:0.5547;" width="118.8148" x="215.7952" y="488.1742" /><line style="stroke:#181818;stroke-width:0.5547;" x1="215.7952" x2="334.61" y1="517.3503" y2="517.3503" /><text fill="#000000" font-family="sans-serif" font-size="15.5328" lengthAdjust="spacing" textLength="96.625" x="226.8901" y="508.1396">ProcessData</text></g><g class="link" data-entity-1="ent0002" data-entity-2="ent0003" data-link-type="dependency" id="lnk4"><polygon fill="#181818" points="48.745,41.051,38.7597,36.6131,43.1976,41.051,38.7597,45.489,48.745,41.051" style="stroke:#181818;stroke-width:1.1095;" /><path d="M28.8553,41.051 C35.4852,41.051 35.4582,41.051 42.0881,41.051" fill="none" style="stroke:#181818;stroke-width:1.1095;" /></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0005" data-link-type="dependency" id="lnk6"><polygon fill="#181818" points="122.705,129.4166,122.8634,118.4906,120.5257,124.3152,114.7011,121.9774,122.705,129.4166" style="stroke:#181818;stroke-width:1.1095;" /><path d="M96.876,68.9534 C104.6541,87.1613 112.2912,105.0389 120.0898,123.2949" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="79.0889" x="115.3866" y="104.366">Succeeded</text></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0002" data-link-type="dependency" id="lnk7"><polygon fill="#181818" points="166.0263,613.2468,157.838,606.0111,160.7357,611.5783,155.1684,614.476,166.0263,613.2468" style="stroke:#181818;stroke-width:1.1095;" /><path d="M74.6891,68.9263 C66.4875,91.7859 56.5838,125.7445 56.5838,156.4377 C56.5838,156.4377 56.5838,156.4377 56.5838,517.0209 C56.5838,573.1424 128.4956,601.411 159.6776,611.2446" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="57.4609" x="58.8028" y="327.3729">Aborted</text></g><g class="link" data-entity-1="ent0005" data-entity-2="ent0003" data-link-type="dependency" id="lnk8"><polygon fill="#181818" points="345.4461,234.9269,337.8103,227.1104,340.2921,232.8751,334.5274,235.3569,345.4461,234.9269" style="stroke:#181818;stroke-width:1.1095;" /><path d="M170.8923,171.0813 C192.1243,178.3739 220.7247,188.3422 251.6253,199.5194 C267.0756,205.108 283.101,210.9988 299.068,217.0086 C307.0514,220.0135 315.0203,223.0481 322.8953,226.0895 C326.8329,227.6102 330.7469,229.1326 334.6277,230.6538 C336.568,231.4145 338.5001,232.1748 340.4225,232.9345 C341.3837,233.3143 342.3426,233.694 343.2989,234.0735 C343.777,234.2632 344.2545,234.4529 344.7314,234.6425 C344.9698,234.7373 339.0232,232.37 339.2613,232.4647" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="79.0889" x="325.0797" y="220.8621">Succeeded</text></g><g class="link" data-entity-1="ent0005" data-entity-2="ent0002" data-link-type="dependency" id="lnk9"><polygon fill="#181818" points="168.9977,604.4243,166.7726,593.7261,165.7596,599.92,159.5657,598.907,168.9977,604.4243" style="stroke:#181818;stroke-width:1.1095;" /><path d="M134.2479,185.5313 C134.2479,209.5927 134.2479,245.838 134.2479,277.3717 C134.2479,277.3717 134.2479,277.3717 134.2479,517.0209 C134.2479,550.9786 152.0597,580.8626 165.112,599.0191" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="57.4609" x="136.4669" y="395.0516">Aborted</text></g><g class="link" data-entity-1="ent0010" data-entity-2="ent0004" data-link-type="dependency" id="lnk11"><polygon fill="#181818" points="325.0797,352.7079,329.5176,342.7225,325.0797,347.1605,320.6417,342.7225,325.0797,352.7079" style="stroke:#181818;stroke-width:1.1095;" /><path d="M325.0797,292.127 C325.0797,306.8162 325.0797,325.149 325.0797,346.051" fill="none" style="stroke:#181818;stroke-width:1.1095;" /></g><g class="link" data-entity-1="ent0004" data-entity-2="ent0004" data-link-type="dependency" id="lnk12"><polygon fill="#181818" points="434.9343,400.4849,445.5076,403.2434,440.4082,399.5845,444.067,394.4852,434.9343,400.4849" style="stroke:#181818;stroke-width:1.1095;" /><path d="M434.9343,379.4844 C447.0604,381.4789 454.8896,384.9789 454.8896,389.9846 C454.8896,394.9903 453.6291,397.41 441.503,399.4045" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="70.4828" x="457.1086" y="395.0516">New Data</text></g><g class="link" data-entity-1="ent0004" data-entity-2="ent0013" data-link-type="dependency" id="lnk14"><polygon fill="#181818" points="259.0918,488.0114,259.2039,477.0848,256.8909,482.9192,251.0564,480.6062,259.0918,488.0114" style="stroke:#181818;stroke-width:1.1095;" /><path d="M270.2021,427.3461 C264.6087,433.2822 259.7293,439.8892 256.2915,447.1232 C250.166,460.0129 250.9382,469.1465 256.4507,481.9008" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="93.5404" x="258.5104" y="462.7303">Enough Data</text></g><g class="link" data-entity-1="ent0013" data-entity-2="ent0004" data-link-type="dependency" id="lnk15"><polygon fill="#181818" points="351.6782,427.4857,352.0004,438.4081,354.0797,432.4864,360.0015,434.5657,351.6782,427.4857" style="stroke:#181818;stroke-width:1.1095;" /><path d="M334.6674,489.2464 C342.3669,483.4444 349.2032,476.4851 353.9263,468.2035 C361.1489,455.5393 360.9183,446.7264 354.56,433.4865" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="43.1784" x="359.4738" y="462.7303">Failed</text></g><g class="link" data-entity-1="ent0013" data-entity-2="ent0002" data-link-type="dependency" id="lnk16"><polygon fill="#181818" points="190.7638,604.3198,200.8947,600.2249,194.6194,600.3313,194.513,594.056,190.7638,604.3198" style="stroke:#181818;stroke-width:1.1095;" /><path d="M249.2857,543.7799 C230.2989,563.4215 209.9968,584.4236 195.3905,599.5335" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="178.3197" x="231.8828" y="579.2264">Succeeded / Save Result</text></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0002" data-link-type="dependency" id="lnk17"><polygon fill="#181818" points="191.0515,616.4139,201.2119,620.4351,196.5942,616.1845,200.8448,611.5668,191.0515,616.4139" style="stroke:#181818;stroke-width:1.1095;" /><path d="M538.3121,351.061 C538.6187,351.6428 538.9183,352.2281 539.2106,352.8168 C553.9045,382.4074 549.9707,395.9157 539.2106,427.1525 C510.2651,511.1821 493.1408,540.4616 416.0576,584.6996 C377.003,607.113 240.8435,614.353 197.7028,616.1386" fill="none" style="stroke:#181818;stroke-width:1.1095;" /><text fill="#000000" font-family="sans-serif" font-size="14.4233" lengthAdjust="spacing" textLength="57.4609" x="533.6632" y="462.7303">Aborted</text></g></g></svg>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.tehik.ee">TEHIK</a>.  
+          Package ig-ee-starter#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R5/">FHIR 5.0.0</a>.
+          Generated 
+  <span title="2026-12-07 08:39:00 +0000">
+    2026-12-07
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+
